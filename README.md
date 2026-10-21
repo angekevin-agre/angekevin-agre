@@ -1,6 +1,6 @@
 # Profile de Ange-Kevin Agre
 
-**Alternant Développeur Web** au sein du pôle Web du **Groupe CARGO** (E-commerce B2C & B2B).
+**Alternant Développeur Web Backend** au sein du pôle Web du **Groupe CARGO** (E-commerce B2C & B2B).
 Étudiant en **Bachelor Concepteur Développeur d'Applications (CDA)** à l'**EPSI Toulouse**.
 
 **Disponible pour toute mission (Freelance / Collaboration).**
