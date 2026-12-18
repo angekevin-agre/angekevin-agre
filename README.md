@@ -81,9 +81,9 @@ Une boutique en ligne complète, conçue de zéro pour des commerçants qui vend
 - **Qualité** : tests PHP et parcours navigateur (Chromium et WebKit, en 360, 390 et 430 px), SonarCloud, accessibilité AA.
 - **En cours** : modules activables pour l'Europe (paiement par carte, TVA et factures, livraison par transporteur).
 
-### Application photo de la CMCI
+### Application photo pour une communauté chrétienne
 
-Une application installable (PWA) où les membres consultent les photos des événements de l'église, avec un accès validé par un administrateur.
+Une application installable (PWA) développée pour une communauté chrétienne : ses membres y retrouvent les photos des cultes et des événements, avec un accès réservé et validé par un administrateur. Elle remplace des liens de partage éparpillés et des fichiers trop lourds par un espace unique, sécurisé et pensé pour le téléphone.
 
 - **Technique** : Symfony 7.4, double authentification, PWA.
 - **RGPD** : désinscription par lien signé à usage unique, purge des comptes inactifs, aucune notification sans consentement.
@@ -101,7 +101,7 @@ Une application installable (PWA) où les membres consultent les photos des év�
 
 ---
 
-**In English:** back-end developer apprentice (PHP, Magento 2) in Toulouse, France. Outside my apprenticeship, I build and run my own production apps: a B2C e-commerce platform (PHP 8.3, React, Docker) and a Symfony PWA for a church community. I work with Claude Code as my main development tool, orchestrating specialised sub-agents, with Codex and GitHub Copilot for code review, automated tests and CI.
+**In English:** back-end developer apprentice (PHP, Magento 2) in Toulouse, France. Outside my apprenticeship, I build and run my own production apps: a B2C e-commerce platform (PHP 8.3, React, Docker) and a Symfony PWA for a Christian community. I work with Claude Code as my main development tool, orchestrating specialised sub-agents, with Codex and GitHub Copilot for code review, automated tests and CI.
 
 <div align="center">
 
