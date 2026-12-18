@@ -2,7 +2,7 @@
 
 ![Ange-Kevin Agre — Backend Developer](./github-banner.png)
 
-**Building expertise in backend engineering and B2B/B2C e-commerce.**
+**Développeur back-end en alternance, spécialisé en e-commerce B2B et B2C.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ange-kevin-agre-a03b3a386/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/angekevin-agre)
@@ -10,56 +10,44 @@
 
 </div>
 
-## About me
+## À propos
 
-I'm a **Backend Developer Apprentice at CARGO Groupe**, working within the **Web Development team** on **B2B and B2C e-commerce applications**, primarily with **PHP and Magento 2**.
+Je suis **développeur back-end en alternance** dans l'équipe web d'un groupe toulousain, sur des plateformes e-commerce B2B et B2C (**PHP, Magento 2**).
 
-I'm pursuing a **Bachelor 3 in Application Design & Development** at **EPSI Toulouse**, with a focus on Full Stack Development and DevOps.
+Je prépare un **Bachelor 3 Concepteur Développeur d'Applications** à l'**EPSI Toulouse** (Full Stack et DevOps).
 
-My goal is to grow as a backend developer, develop solid expertise in **e-commerce engineering**, and contribute to **reliable, secure and maintainable applications**.
+En parallèle, je conçois et maintiens **mes propres applications, en production**, avec ma propre technique : PHP 8.3, Symfony, React et Docker.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Ce qui me fait progresser
 
-### What I work on
+Ma force, ce sont **les projets personnels**. Mon alternance m'a fait découvrir le e-commerce, et j'ai voulu aller plus loin : **apprendre à concevoir une plateforme e-commerce de A à Z, à partir de zéro**.
 
-- Magento 2 backend maintenance and improvements
-- PHP debugging and technical issue investigation
-- B2B migration support and functional testing
-- Technical SEO: sitemaps, indexing and `robots.txt`
-- Security maintenance and quality checks
+- **J'apprends en construisant** : chaque projet me confronte à de vrais problèmes (sécurité, données, performance, mise en production), et c'est en les résolvant que je progresse.
+- **Je fais des erreurs, et j'en tire des leçons** : chaque anomalie devient un test, une règle écrite ou une meilleure pratique.
+- **L'IA accélère mon apprentissage** : elle me permet d'aller plus vite et plus loin, mais je relis, je teste et je comprends chaque ligne avant qu'elle parte en production.
+- **Je continue de me former** au-delà de mon alternance : architecture logicielle, tests automatisés, DevOps et développement assisté par l'IA.
 
-</td>
-<td width="50%" valign="top">
-
-### What I'm learning
-
-- Advanced PHP and SQL fundamentals
-- Object-oriented programming and architecture
-- Symfony and modern backend practices
-- Automated testing and CI/CD workflows
-- DevOps and responsible AI-assisted development
-
-</td>
-</tr>
-</table>
-
-## Technology & tools
+## Technologies et outils
 
 <div align="center">
 
-**Backend & data**
+**Back-end et données**
 
-<img src="https://skillicons.dev/icons?i=php,mysql,symfony&theme=light&perline=3" height="46" alt="PHP, MySQL and Symfony" />
+<img src="https://skillicons.dev/icons?i=php,mysql,symfony&theme=light&perline=3" height="46" alt="PHP, MySQL et Symfony" />
 
-**Frontend fundamentals**
+**Front-end**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=light&perline=5" height="46" alt="HTML, CSS, JavaScript, React and Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=light&perline=5" height="46" alt="HTML, CSS, JavaScript, React et Tailwind CSS" />
 
-**Development workflow**
+**Outils de développement**
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,vscode&theme=light&perline=5" height="46" alt="Git, GitHub, GitLab, Docker and VS Code" />
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,vscode&theme=light&perline=5" height="46" alt="Git, GitHub, GitLab, Docker et VS Code" />
+
+**Développement assisté par l'IA**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-Développement-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-Revue_de_code-412991?style=flat-square&logo=openai&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-Revue_de_code-181717?style=flat-square&logo=githubcopilot&logoColor=white)
 
 <br />
 
@@ -69,47 +57,54 @@ My goal is to grow as a backend developer, develop solid expertise in **e-commer
 
 </div>
 
-> **Currently learning:** Symfony, software architecture and testing practices.
+## Développer avec Claude Code et les agents IA
 
-## Professional experience
+Je maîtrise **Claude Code** et je l'utilise au quotidien, comme une équipe encadrée et non comme un simple générateur de code :
 
-### Magento 2 Backend Developer — Apprenticeship
+- **Claude Code développe** : une session responsable par ticket, qui orchestre des sous-agents spécialisés (back-end, front-end, tests) dans une branche dédiée.
+- **Codex et GitHub Copilot relisent** : une revue indépendante avant chaque fusion, surtout sur la sécurité, les données et les migrations.
+- **Des règles écrites encadrent les agents** : conventions de code, sécurité, accessibilité, mobile d'abord, aucune donnée ni secret dans Git.
+- **Rien ne part sans preuve** : tests automatisés, parcours navigateur, analyse SonarCloud et PHPStan, puis recette avant la mise en production.
+- **Je garde la main** : je découpe le travail en tickets, je relis, je tranche les choix techniques et je sais les expliquer.
 
-**CARGO Groupe · Web Development Team**  
-*Toulouse, France | September 2026 – Present*
+## Projets personnels en production
 
-I contribute to the development, maintenance and continuous improvement of **B2B and B2C e-commerce platforms**. My work involves backend troubleshooting, functional validation, technical SEO, platform evolution and collaboration with the development team using Git-based workflows.
+> Réalisés en dehors de mon alternance, sans Magento et sans aucun code de mon employeur. Le code est privé : je présente volontiers l'architecture et les choix techniques en entretien.
 
-**Areas of contribution**
+### Plateforme e-commerce B2C
 
-`Backend maintenance` · `Bug fixing` · `E-commerce` · `Migration testing` · `Technical SEO` · `Security maintenance` · `Quality assurance`
+Une boutique en ligne complète, conçue de zéro pour des commerçants qui vendent depuis leur téléphone : catalogue, commandes et gestion au quotidien. Elle est en production.
 
-## Selected technical work
+- **Technique** : PHP 8.3 en architecture en couches, React, Vite, Tailwind CSS, MySQL et MariaDB, Docker.
+- **Fonctions** : catalogue, panier, commandes et stock, espace client, back-office React pensé pour le mobile, console d'administration, application installable (PWA).
+- **Sécurité** : isolation stricte des données entre boutiques, double authentification, requêtes préparées, jetons anti-CSRF, sauvegardes quotidiennes avec restauration testée.
+- **Qualité** : tests PHP et parcours navigateur (Chromium et WebKit, en 360, 390 et 430 px), SonarCloud, accessibilité AA.
+- **En cours** : modules activables pour l'Europe (paiement par carte, TVA et factures, livraison par transporteur).
 
-I develop academic and personal projects to practise backend development, API design, databases and software quality.
+### Application photo de la CMCI
 
-**[Civicscope — REST API](https://github.com/angekevin-agre/civicscope-api-rest)**  
-Academic project using **Java 21, Spring Boot and PostgreSQL**, with REST endpoints and database persistence.
+Une application installable (PWA) où les membres consultent les photos des événements de l'église, avec un accès validé par un administrateur.
 
-For more projects and technical experience, visit my **[LinkedIn profile](https://www.linkedin.com/in/ange-kevin-agre-a03b3a386/)**.
+- **Technique** : Symfony 7.4, double authentification, PWA.
+- **RGPD** : désinscription par lien signé à usage unique, purge des comptes inactifs, aucune notification sans consentement.
+- **Qualité** : plus de 600 tests automatisés, PHPStan, contrôle du formatage.
 
-## Education
+## Ma façon de travailler
 
-**EPSI Toulouse** — Bachelor 3, Application Design & Development  
-*Full Stack Development & DevOps | 2026–2027 (in progress)*
+- **Tickets, branches et pull requests**, avec recette, préproduction puis mise en production, et un retour arrière prévu.
+- **Mobile d'abord**, accessibilité et performance mesurées.
+- **Sécurité dès la conception** : requêtes préparées, protection CSRF, double authentification, secrets hors du code.
 
-## My approach
+## Formation
 
-> Learn continuously. Understand the problem. Write maintainable code. Test changes. Improve with every delivery.
+**EPSI Toulouse** : Bachelor 3 Concepteur Développeur d'Applications (Full Stack et DevOps), 2026-2027.
+
+---
+
+**In English:** back-end developer apprentice (PHP, Magento 2) in Toulouse, France. Outside my apprenticeship, I build and run my own production apps: a B2C e-commerce platform (PHP 8.3, React, Docker) and a Symfony PWA for a church community. I work with Claude Code as my main development tool, orchestrating specialised sub-agents, with Codex and GitHub Copilot for code review, automated tests and CI.
 
 <div align="center">
 
-### Let's connect
-
-Always happy to exchange ideas about **PHP, Magento 2, backend engineering and e-commerce technology**.
-
-[![LinkedIn](https://img.shields.io/badge/Professional_Profile-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ange-kevin-agre-a03b3a386/)
-
-<sub>Previous GitHub account: <a href="https://github.com/Boneho-dev">@Boneho-dev</a></sub>
+<sub>Ancien compte GitHub : <a href="https://github.com/Boneho-dev">@Boneho-dev</a></sub>
 
 </div>
