@@ -89,6 +89,19 @@ Une application installable (PWA) développée pour une communauté chrétienne 
 - **RGPD** : désinscription par lien signé à usage unique, purge des comptes inactifs, aucune notification sans consentement.
 - **Qualité** : plus de 600 tests automatisés, PHPStan, contrôle du formatage.
 
+## En cours de développement
+
+### AGRE AI Team : une équipe d'agents IA vocaux
+
+Une application privée qui permet de tenir de vraies réunions **à la voix** avec une équipe de quatre agents IA spécialisés : un chef d'équipe, une ingénieure, un analyste sécurité et une experte business. Ils débattent, se contredisent, vérifient leurs sources et retiennent les décisions prises.
+
+- **Pensée pour le téléphone** : une application installable (PWA) sur iPhone et ordinateur, utilisable partout, même en démonstration devant un client.
+- **Un socle réutilisable** : rien n'est propre à un client dans le code. Pour une boutique, un restaurant ou une entreprise, on change la configuration (noms et rôles des agents, voix, profil de l'entreprise, couleurs), pas le code.
+- **Fiable et maîtrisée** : chaque affirmation indique son niveau de vérification, le budget des appels IA est plafonné, et un espace de démonstration isolé utilise uniquement des données fictives.
+- **Technique** : Node.js, Fastify, TypeScript, React, MySQL, Prisma ; Claude pour le raisonnement, OpenAI pour la voix ; déployée sur un hébergement mutualisé, sans infrastructure coûteuse.
+
+*Code privé, démonstration vidéo à venir.*
+
 ## Ma façon de travailler
 
 - **Tickets, branches et pull requests**, avec recette, préproduction puis mise en production, et un retour arrière prévu.
@@ -101,7 +114,7 @@ Une application installable (PWA) développée pour une communauté chrétienne 
 
 ---
 
-**In English:** back-end developer apprentice (PHP, Magento 2) in Toulouse, France. Outside my apprenticeship, I build and run my own production apps: a B2C e-commerce platform (PHP 8.3, React, Docker) and a Symfony PWA for a Christian community. I work with Claude Code as my main development tool, orchestrating specialised sub-agents, with Codex and GitHub Copilot for code review, automated tests and CI.
+**In English:** back-end developer apprentice (PHP, Magento 2) in Toulouse, France. Outside my apprenticeship, I build and run my own production apps: a B2C e-commerce platform (PHP 8.3, React, Docker) and a Symfony PWA for a Christian community. I am currently building AGRE AI Team, a reusable voice-first team of AI agents (Node.js, TypeScript, React) designed for phones. I work with Claude Code as my main development tool, orchestrating specialised sub-agents, with Codex and GitHub Copilot for code review, automated tests and CI.
 
 <div align="center">
 
